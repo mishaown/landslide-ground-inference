@@ -1,5 +1,11 @@
 # Two Towers, California
 
+The local copy and peer ZIP contain the original `monitoring_data.csv` plus
+observation-only `development_daily.csv` (366 calendar days) and
+`monitoring_daily.csv` (660 calendar days through 21 July 2017). Sensor gaps
+remain missing. The reader uses the original hourly CSV; daily files provide
+inspectable processed inputs. None is uploaded to GitHub.
+
 Download `monitoring_data.csv` from the USGS release
 [Data from in-situ landslide monitoring, Trinity County, California](https://doi.org/10.5066/F7GF0SFS)
 ([provider record](https://www.sciencebase.gov/catalog/item/59767913e4b0ec1a4887871b))

@@ -60,7 +60,9 @@ def main():
                     for stage in ['prepare','pilot','fit']:call('johnson_fitted_exponent.py',stage)
                     call('johnson_boundary_recovery.py');continue
                 stages=['prepare','fit','freeze','evaluate','sensitivity'] if args.stage=='all' else [args.stage]
-                if 'prepare' in stages and not (out/'prepared_data/johnson_creek/development_daily.csv').exists():
+                if ('prepare' in stages
+                    and not (out/'prepared_data/johnson_creek/development_daily.csv').exists()
+                    and not (args.data_root/'johnson_creek/development_daily.csv').exists()):
                     call('prepare_johnson_data.py')
                 for stage in stages:
                     if stage not in ['prepare','fit','freeze','evaluate','sensitivity']:p.error('Unknown Johnson Creek stage: '+stage)

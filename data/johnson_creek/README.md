@@ -1,5 +1,9 @@
 # Johnson Creek, Oregon
 
+The local copy and peer ZIP contain observation-only `development_daily.csv`
+(365 days) and `monitoring_daily.csv` (547 days). Fitting can use these directly,
+without Excel or the original workbook. The files are excluded from GitHub.
+
 Obtain Appendix A of Schulz and Ellis (2007),
 [USGS Open-File Report 2007-1127](https://doi.org/10.3133/ofr20071127),
 and save the original workbook here as `Appendix_A.xls`.
@@ -14,5 +18,6 @@ documented cross-section rather than a whole-slide strength estimate.
 
 Development is 1 October 2005--30 September 2006; replay is
 1 October 2006--31 March 2007. The latter has already been examined in the study.
-Run `prepare-data` to generate daily CSV inputs outside the repository. Original
+Optionally run `prepare-data` with the original workbook to rebuild the daily
+CSVs outside the repository. Original
 source terms govern the workbook, independently of this package's software licence.

@@ -1,13 +1,15 @@
 # Original data sources
 
-Only source instructions are distributed in this folder. Obtain inputs from the
-original provider and retain its attribution and reuse terms. Raw and prepared
-observations are ignored by Git and absent from the peer-testing ZIP.
+GitHub distributes source instructions only. The local copy and peer-testing ZIP
+also contain the observational CSVs and attributed Minor Creek source needed for
+execution. They contain no fitted values or model predictions. Original provider
+attribution and terms remain applicable; all inputs are ignored by Git.
+`data/sources.json` records units, preprocessing and input-file checksums.
 
 | Site | Original access route | Required local input |
 |---|---|---|
 | Minor Creek | [Lal and Buscarnera simulator](https://github.com/divyanshulal/Differentiable-Geomechanics-Simulator-for-Landslide-Prediction), [associated article](https://doi.org/10.1016/j.compgeo.2026.108323) | `minor_creek/source_simulator.py` |
-| Johnson Creek | [Schulz and Ellis, USGS OFR 2007-1127](https://doi.org/10.3133/ofr20071127), Appendix A workbook | `johnson_creek/Appendix_A.xls` |
+| Johnson Creek | [Schulz and Ellis, USGS OFR 2007-1127](https://doi.org/10.3133/ofr20071127), Appendix A workbook | `johnson_creek/development_daily.csv`, `monitoring_daily.csv`; optional raw workbook |
 | Two Towers | [USGS in-situ monitoring release](https://doi.org/10.5066/F7GF0SFS), [provider record](https://www.sciencebase.gov/catalog/item/59767913e4b0ec1a4887871b) | `two_towers/monitoring_data.csv` |
 
 Minor Creek uses figure-digitized benchmark observations, not a newly acquired

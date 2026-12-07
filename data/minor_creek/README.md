@@ -1,5 +1,10 @@
 # Minor Creek
 
+The local copy and peer ZIP include `forcing_pressure.csv` (101 rows),
+`displacement.csv` (28 surveys) and the attributed `source_simulator.py`. CSVs
+export the exact benchmark arrays and nearest-model-step indices. The loader
+retains the source tensor precision. All these inputs are excluded from GitHub.
+
 Download [`safe_copy_correction_minor_creek.py`](https://raw.githubusercontent.com/divyanshulal/Differentiable-Geomechanics-Simulator-for-Landslide-Prediction/af99e5e808a3b67d7fe91ad93ee63e58bec52ba9/safe_copy_correction_minor_creek.py)
 and save it here as `source_simulator.py`. The pinned source revision is
 `af99e5e808a3b67d7fe91ad93ee63e58bec52ba9`. Its licence is retained in `vendor/LICENSE`;

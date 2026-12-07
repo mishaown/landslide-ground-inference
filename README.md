@@ -15,8 +15,9 @@ The repository is private during author review. The `scripts/` implementation is
 present in the local peer-testing package and excluded from Git until acceptance.
 A Git clone currently provides the launcher, dependencies, licences and input
 instructions; it is not the complete executable implementation. Extract the peer
-package to run the experiments. The ZIP includes the ignored code, but no source
-data, fitted values, results, figures, logs or Git history.
+package to run the experiments. The ZIP includes the ignored code and observational input CSVs, with original
+source attribution. It contains no fitted values, model results, figures, logs or
+Git history. Data remain excluded from GitHub.
 
 After acceptance, remove `/scripts/` from `.gitignore`, review the source and add
 `scripts/` to Git. Keep data and generated outputs excluded. No release occurs
@@ -42,18 +43,27 @@ does not need Blender or a GPU.
 ## Original inputs
 
 See [data/README.md](data/README.md) for original sources, file names, units and
-sensor references. Input records are obtained separately from their providers.
-The code licence does not replace original data/source-code terms.
+sensor references. The local copy and peer ZIP include the observational CSVs
+and the attributed Minor Creek source needed by its loader. GitHub contains
+source instructions only. The code licence does not replace original data/source-code terms.
 
 ```text
 data/
+  sources.json
   minor_creek/source_simulator.py
-  johnson_creek/Appendix_A.xls
+  minor_creek/forcing_pressure.csv
+  minor_creek/displacement.csv
+  johnson_creek/development_daily.csv
+  johnson_creek/monitoring_daily.csv
   two_towers/monitoring_data.csv
+  two_towers/development_daily.csv
+  two_towers/monitoring_daily.csv
 ```
 
-`--data-root PATH` selects another input directory with this layout. No real
-monitoring data are included. The synthetic check generates its own inputs.
+`--data-root PATH` selects another input directory with this layout. The bundled
+CSVs contain observations, not fitted predictions. The synthetic check generates
+its own inputs. The original Johnson Creek `Appendix_A.xls` is optional and is
+needed only to rebuild its daily CSVs from the workbook.
 
 ## Quick numerical check
 
@@ -69,7 +79,7 @@ and tests coordinate/domain mappings for both field mechanical settings and a
 fitted power-law exponent. It performs no field fitting and needs no monitoring
 downloads. Generated check records and plots go to the external output folder.
 
-With the attributed Minor Creek source obtained separately:
+To include the bundled attributed Minor Creek source in verification:
 
 ```text
 python run.py verify --with-source --data-root ./data --output-root ../source-checks
@@ -93,10 +103,11 @@ against accidental replacement. Minor Creek uses all benchmark observations;
 Johnson Creek and Two Towers retain their declared development/replay splits.
 These are reproductions of already examined records, not new blind validation.
 
-Johnson Creek preparation reads the original workbook and writes daily inputs to
-`OUTPUT/prepared_data/johnson_creek/`. It reconstructs logger times, resolves
+Johnson Creek fitting uses the supplied daily CSVs directly. Optional raw-workbook
+preparation writes daily inputs to `OUTPUT/prepared_data/johnson_creek/`. It reconstructs logger times, resolves
 duplicates, aggregates daily sensors/rainfall and applies the declared short-gap
-rule. To run preparation alone:
+rule. After obtaining `data/johnson_creek/Appendix_A.xls` from the original provider,
+run preparation alone:
 
 ```text
 python run.py prepare-data --site johnson-creek --data-root ./data --output-root ../field-run
