@@ -1,0 +1,6 @@
+* text=auto
+vendor/minor_creek_simulator.py -text
+*.pdf binary
+*.png binary
+*.xls binary
+*.npz binary

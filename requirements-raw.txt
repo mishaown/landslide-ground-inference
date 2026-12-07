@@ -1,0 +1,2 @@
+# Optional reader for rebuilding daily data from the original .xls workbook.
+xlrd>=2.0.1,<3

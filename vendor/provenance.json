@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/divyanshulal/Differentiable-Geomechanics-Simulator-for-Landslide-Prediction",
+  "original_path": "safe_copy_correction_minor_creek.py",
+  "sha256": "734299d65b78257911de6dbbb306036aac599d83773be897de3da249b6c6da42",
+  "license": "MIT",
+  "scientific_sources": [
+    "Iverson (2005), Figure 10, DOI 10.1029/2004JF000268; original observations credited to Iverson and Major (1987)",
+    "Li et al. (2023), DOI 10.1007/s10346-023-02039-1",
+    "Lal and Buscarnera (2026), DOI 10.1016/j.compgeo.2026.108323"
+  ],
+  "observation_support": "Figure-digitized benchmark, not newly acquired raw sensor observations.",
+  "local_input_path": "data/minor_creek/source_simulator.py",
+  "commit": "af99e5e808a3b67d7fe91ad93ee63e58bec52ba9",
+  "download_url": "https://raw.githubusercontent.com/divyanshulal/Differentiable-Geomechanics-Simulator-for-Landslide-Prediction/af99e5e808a3b67d7fe91ad93ee63e58bec52ba9/safe_copy_correction_minor_creek.py"
+}
