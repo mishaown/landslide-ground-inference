@@ -9,20 +9,6 @@ softplus-smoothed creep. It includes synthetic coordinate checks and site-specif
 experiments for Minor Creek, Johnson Creek and Two Towers. Scientific derivations,
 interpretation and reported results are in the manuscript.
 
-## Repository and local package
-
-The repository is private during author review. The `scripts/` implementation is
-present in the local peer-testing package and excluded from Git until acceptance.
-A Git clone currently provides the launcher, dependencies, licences and input
-instructions; it is not the complete executable implementation. Extract the peer
-package to run the experiments. The ZIP includes the ignored code and observational input CSVs, with original
-source attribution. It contains no fitted values, model results, figures, logs or
-Git history. Data remain excluded from GitHub.
-
-After acceptance, remove `/scripts/` from `.gitignore`, review the source and add
-`scripts/` to Git. Keep data and generated outputs excluded. No release occurs
-automatically.
-
 ## Requirements
 
 Python 3.12 or 3.13 with the packages in `requirements.txt`. CPU execution is
